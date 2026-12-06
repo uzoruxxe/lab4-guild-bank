@@ -1,11 +1,9 @@
-scalaVersion := "3.9.0"
+ThisBuild / version := "0.1.0-SNAPSHOT"
 
-lazy val root = rootProject
+ThisBuild / scalaVersion := "3.3.3"
+
+lazy val root = (project in file("."))
   .settings(
     name := "lab4",
-    libraryDependencies ++= Seq(
-      //You can add library dependencies here, for example,
-      //"org.scalatest" %% "scalatest" % "3.2.19" % Test,
-      //"org.scalameta" %% "munit" % "1.2.3" % Test
-    )
+    libraryDependencies += "org.scalatest" %% "scalatest" % "3.2.18" % Test
   )
